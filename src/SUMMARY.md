@@ -26,3 +26,7 @@
 # 2026-09-30
 
 - [Y&#xCA;U C&#x1EA6;U B&#xC1;O GI&#xC1; D&#x1EF0; &#xC1;N](./2026-09-30/b54649b8c57c4bf986b496701f21e93c9cf7db2f86e3807f5a6bf2e53f32bdb0.md)
+
+# 2026-11-05
+
+- [SWIFT Invoice 98 2026 +99+101-2026 Getzner Textil Company](./2026-11-05/73f1236f9ecad04085c847de2e4767c2d6854d4afaf666bdfd71686da2fcbd09.md)
